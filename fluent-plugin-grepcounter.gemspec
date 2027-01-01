@@ -6,7 +6,7 @@ Gem::Specification.new do |s|
   s.version     = "0.6.0"
   s.authors     = ["Naotoshi Seo"]
   s.email       = ["sonots@gmail.com"]
-  s.homepage    = "https://github.com/sonots/fluent-plugin-grepcounter"
+  s.homepage    = "https://github.com/fluent-plugins-nursery/fluent-plugin-grepcounter"
   s.summary     = "Fluentd plugin to count the number of matched messages, and emit if exceeds the threshold"
   s.description = s.summary
   s.licenses    = ["MIT"]
